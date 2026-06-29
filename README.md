@@ -7,25 +7,10 @@ gösteren iki notebook içerir. Hesaplamalı nörobilim alanına başlangıç
 
 ## İçerik
 
-| 
-Notebook 
-| 
-Açıklama 
-|
-|
-----------
-|
-----------
-|
-| `01_synthetic_ica.ipynb` 
-|
- Kontrollü ortamda ICA: 3 kanallı sentetik sinyal, bilinen göz kırpması artefaktı, ICA ile tespit ve temizlik.
-|
-|
-`02_real_data_ica_validation.ipynb` 
-| 
-PhysioNet EEGBCI veri setinde ICA temizliği ve sayısal doğrulama 
-|
+| Notebook | Açıklama |
+|----------|----------|
+| `01_synthetic_ica.ipynb` | Kontrollü ortamda ICA: 3 kanallı sentetik sinyal, bilinen göz kırpması artefaktı, ICA ile tespit ve temizlik |
+| `02_real_data_ica_validation.ipynb` | PhysioNet EEGBCI veri setinde ICA temizliği ve sayısal doğrulama |
 
 ## Anahtar Bulgu
 
@@ -55,11 +40,6 @@ scipy
 Her iki notebook bağımsız çalışır. Google Colab veya yerel Jupyter 
 ortamında açılabilir. Gerçek veri notebook'u ilk çalıştırmada veriyi 
 otomatik indirir (~50 MB).
-
-## Yazar
-
-Melda Rana Alaşahin — Tıp öğrencisi, hesaplamalı nörobilim alanına 
-ilgi duyan.
 
 ## Notlar
 
